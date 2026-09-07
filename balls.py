@@ -112,9 +112,7 @@ while True:
 				ballz += new_ballz
 			
 	# Deletes ballz too small
-	for ball in ballz:
-		if ball.size < min_size:
-			ballz.remove(ball)
+	ballz = [ball for ball in ballz if ball.size >= min_size]
 	
 	# Wall collision
 	for ball in ballz:
